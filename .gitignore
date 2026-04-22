@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+logs/
+src/logs/
+src/components/logs/
+artifacts/*.csv
+*.egg-info/
+.env
